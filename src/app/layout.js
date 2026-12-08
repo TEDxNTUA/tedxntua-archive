@@ -22,9 +22,12 @@ export const metadata = {
   ]
 };
 
-export default function RootLayout({children}) {
+export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <meta name="facebook-domain-verification" content="6u6fxwwo3sp0vwbfmqq2yhgqtkbsnv" />
+      </head>
       <body className="bg-black font-[Helvetica]">
         {/* <ModalWrapper />  */}
         <div>
